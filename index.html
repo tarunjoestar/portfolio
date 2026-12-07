@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <title>Tarun — CV—'26</title>
+    <meta
+      name="description"
+      content="Portfolio of Tarun Arumugam (@tarunjoestar) — CS student at SASTRA building real-time 3D worlds, WebGL2 voxel engines, and interactive web systems."
+    />
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/favicon.png" />
+    <link rel="stylesheet" href="./styles/fonts.css" />
+    <link rel="stylesheet" href="./styles/vitae.css" />
+  </head>
+  <body>
+    <div id="gridOverlay" class="grid-overlay" aria-hidden="true" hidden>
+      <div class="grid-overlay__inner">
+        <div class="grid-overlay__col"></div>
+        <div class="grid-overlay__col"></div>
+        <div class="grid-overlay__col"></div>
+        <div class="grid-overlay__col"></div>
+        <div class="grid-overlay__col"></div>
+        <div class="grid-overlay__col"></div>
+        <div class="grid-overlay__col"></div>
+      </div>
+    </div>
+
+    <nav id="topNav" class="top-nav">
+      <div class="top-nav__inner">
+        <div class="top-nav__left">
+          <a href="#hero" class="rollup-link top-nav__brand">
+            <span class="rollup-link__track">
+              <span>CV—'26</span>
+              <span aria-hidden="true">CV—'26</span>
+            </span>
+          </a>
+        </div>
+        <div class="top-nav__right">
+          <button
+            id="gridToggleBtn"
+            type="button"
+            class="grid-toggle-btn"
+            aria-pressed="false"
+            title="Toggle architectural layout grid"
+          >
+            ⌗
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page-shell">
+      <!-- Hero -->
+      <header id="hero" class="hero">
+        <h1 class="hero__title">tarun</h1>
+
+        <div class="hero__subline">
+          <div class="hero__subline-spacer"></div>
+          <div class="hero__subline-lines">
+            <p class="hero__line">
+              Tarun is a <span class="hero__serif">creative developer</span>
+            </p>
+            <p class="hero__line">building real-time 3D worlds</p>
+            <p class="hero__line">
+              and <span class="hero__serif">interactive web</span> systems.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__time">
+            <span id="istClock" class="mono">--:--:--</span>
+            <span class="mono">INDIA STANDARD TIME</span>
+          </div>
+
+          <div class="hero__barcode-wrap">
+            <div class="barcode" aria-hidden="true">
+              <div class="barcode__bar" style="width: 3px"></div>
+              <div class="barcode__bar" style="width: 3px"></div>
+              <div class="barcode__bar" style="width: 5px"></div>
+              <div class="barcode__bar" style="width: 2px"></div>
+              <div class="barcode__bar" style="width: 4px"></div>
+              <div class="barcode__bar" style="width: 3px"></div>
+              <div class="barcode__bar" style="width: 5px"></div>
+              <div class="barcode__bar" style="width: 2px"></div>
+              <div class="barcode__bar" style="width: 3px"></div>
+              <div class="barcode__bar" style="width: 4px"></div>
+            </div>
+            <div class="hero__auth-text">
+              <span class="mono">OFFICIAL MARK OF</span>
+              <span class="mono">AUTHENTICITY ©2026</span>
+            </div>
+          </div>
+
+          <div class="hero__coords">
+            <span class="mono">10.7282° N, 79.0184° E</span>
+            <span class="mono">SASTRA · THANJAVUR, IN</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Featured Animated Grain Mesh Banner -->
+      <section class="banner-card" aria-label="Profile overview banner">
+        <canvas id="shaderCanvas" class="banner-canvas" aria-hidden="true"></canvas>
+        <div class="banner-overlay">
+          <div class="banner-overlay__col1">
+            <span class="mono">CS UNDERGRAD</span>
+            <span class="sq-marker sq-spin" aria-hidden="true"></span>
+            <span class="mono">[SASTRA UNIVERSITY]</span>
+          </div>
+          <div class="banner-overlay__col2">
+            <span class="mono">WORK STATUS</span>
+            <span class="mono">[OPEN TO SWE &amp; GRAPHICS ROLES]</span>
+          </div>
+          <div class="banner-overlay__col3">
+            <span class="mono">GITHUB PROFILE</span>
+            <a
+              href="https://github.com/tarunjoestar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mono banner-link"
+            >
+              @TARUNJOESTAR
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Intro & Selected Works -->
+      <section id="work" class="intro-section">
+        <div class="breadcrumb">
+          <span class="mono">[ ABOUT TARUN ]</span>
+          <span class="sq-marker" aria-hidden="true"></span>
+        </div>
+
+        <div class="about-row">
+          <div class="about-cube" aria-hidden="true"></div>
+          <h2 id="aboutHeadline" class="about-headline">
+            TARUN IS A COMPUTER SCIENCE STUDENT AT SASTRA. DRIVEN BY CRAFT AND SHAPED BY REAL-TIME GRAPHICS, VOXEL ENGINES, AND INTERACTIVE WEB SYSTEMS.
+          </h2>
+        </div>
+
+        <div class="work-row-staggered">
+          <div class="work-card work-card--left">
+            <a
+              href="https://github.com/tarunjoestar/GOJO"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-card__media"
+              style="aspect-ratio: 0.753"
+            >
+              <img src="./assets/gojo.jpg" alt="GOJO Visualizer" loading="lazy" />
+            </a>
+            <div class="work-card__caption">
+              <div class="work-card__caption-main">
+                <a
+                  href="https://github.com/tarunjoestar/GOJO"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mono"
+                >
+                  GOJO VISUALIZER
+                </a>
+                <span class="sq-marker sq-spin" aria-hidden="true"></span>
+                <span class="mono">[THREE.JS · MEDIAPIPE]</span>
+              </div>
+              <a
+                href="https://github.com/tarunjoestar/GOJO"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mono work-card__repo-link"
+              >
+                [ GITHUB ↗ ]
+              </a>
+            </div>
+          </div>
+
+          <div class="work-card work-card--right">
+            <a
+              href="https://github.com/tarunjoestar/Minecraft-sandbox"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-card__media"
+              style="aspect-ratio: 0.667"
+            >
+              <img
+                src="./assets/minecraft-sandbox.jpg"
+                alt="VoxelCloud Sandbox"
+                loading="lazy"
+                style="image-rendering: pixelated"
+              />
+            </a>
+            <div class="work-card__caption">
+              <div class="work-card__caption-main">
+                <a
+                  href="https://github.com/tarunjoestar/Minecraft-sandbox"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mono"
+                >
+                  VOXELCLOUD SANDBOX
+                </a>
+                <span class="sq-marker sq-spin" aria-hidden="true"></span>
+                <span class="mono">[TYPESCRIPT · WEBGL2 · MONGODB]</span>
+              </div>
+              <a
+                href="https://github.com/tarunjoestar/Minecraft-sandbox"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mono work-card__repo-link"
+              >
+                [ GITHUB ↗ ]
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card work-card--center" style="max-width: 720px;">
+          <a
+            href="https://tarunjoestar.github.io/type-garden/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="work-card__media"
+            style="aspect-ratio: 1; background: #000000; border: 1px solid #222222;"
+          >
+            <img src="./assets/type-garden.jpg" alt="Type Garden" loading="lazy" />
+          </a>
+          <div class="work-card__caption">
+            <div class="work-card__caption-main">
+              <a
+                href="https://tarunjoestar.github.io/type-garden/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mono"
+              >
+                TYPE GARDEN
+              </a>
+              <span class="sq-marker sq-spin" aria-hidden="true"></span>
+              <span class="mono">[HTML5 CANVAS · PROCEDURAL]</span>
+            </div>
+            <a
+              href="https://github.com/tarunjoestar/type-garden"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mono work-card__repo-link"
+            >
+              [ GITHUB ↗ ]
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="skills-section">
+        <div class="breadcrumb">
+          <span class="mono">[ MY SKILLS ]</span>
+          <span class="sq-marker" aria-hidden="true"></span>
+        </div>
+        <div class="skills-body">
+          <div class="skills-spacer"></div>
+          <h3 id="skillsStatement" class="skills-statement">
+            My approach pairs systems rigor with tactile browser experiences, spanning C++, C, Java, Python, and TypeScript. From off-thread Web Worker chunk meshing and Three.js WebGL2 shaders to MediaPipe vision, Express WebSockets, and MongoDB persistence, I build fast interactive software that runs cleanly and feels alive.
+          </h3>
+        </div>
+      </section>
+
+      <!-- Repositories & Experience -->
+      <section id="experience" class="experience-section">
+        <div class="breadcrumb">
+          <span class="mono">[ REPOSITORIES &amp; EXPERIENCE ]</span>
+          <span class="sq-marker" aria-hidden="true"></span>
+        </div>
+
+        <div class="exp-list">
+          <a
+            href="https://github.com/tarunjoestar/Minecraft-sandbox"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="exp-row"
+          >
+            <div class="exp-row__left">
+              <span class="sq-marker" aria-hidden="true" style="margin-top: 2px"></span>
+              <div class="exp-row__meta">
+                <span class="mono">VOXELCLOUD ENGINE</span>
+                <span class="mono mono-muted">[MINECRAFT-SANDBOX · TS]</span>
+              </div>
+            </div>
+            <p class="mono exp-row__desc">
+              ENGINEERED A DUAL-MODE 3D VOXEL SANDBOX WITH THREE.JS WEBGL2, OFF-THREAD WEB WORKER CHUNK MESHING, SIMPLEX NOISE TERRAIN, 20 HZ WEBSOCKET MULTIPLAYER, AND MONGODB + INDEXEDDB PERSISTENCE.
+            </p>
+            <span class="mono exp-row__loc">TYPESCRIPT / REPO ↗</span>
+          </a>
+
+          <a
+            href="https://tarunjoestar.github.io/type-garden/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="exp-row"
+          >
+            <div class="exp-row__left">
+              <span class="sq-marker" aria-hidden="true" style="margin-top: 2px"></span>
+              <div class="exp-row__meta">
+                <span class="mono">TYPE GARDEN</span>
+                <span class="mono mono-muted">[CANVAS · ZERO-BUILD]</span>
+              </div>
+            </div>
+            <p class="mono exp-row__desc">
+              BUILT A BOTANICAL TYPING TEST COMBINING MONKEYTYPE METRICS WITH PROCEDURAL STEMS, THORNS, AND SPIRAL ROSES, 10 CURATED PALETTES, ZEN &amp; POSTER MODES, AND PNG / SVG / MP4 EXPORTS.
+            </p>
+            <span class="mono exp-row__loc">HTML5 CANVAS / LIVE ↗</span>
+          </a>
+
+          <a
+            href="https://github.com/tarunjoestar/GOJO"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="exp-row"
+          >
+            <div class="exp-row__left">
+              <span class="sq-marker" aria-hidden="true" style="margin-top: 2px"></span>
+              <div class="exp-row__meta">
+                <span class="mono">GOJO CURSED VISUALIZER</span>
+                <span class="mono mono-muted">[MEDIAPIPE · THREE.JS]</span>
+              </div>
+            </div>
+            <p class="mono exp-row__desc">
+              CREATED A REAL-TIME WEBCAM HAND-TRACKING VISUALIZER COMBINING GOOGLE MEDIAPIPE LANDMARK DETECTION WITH THREE.JS GLOWING PARTICLE SHADERS AND SPATIAL ANIMATIONS.
+            </p>
+            <span class="mono exp-row__loc">THREE.JS / REPO ↗</span>
+          </a>
+
+          <a
+            href="https://chiyos-dad-dreamscape.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="exp-row"
+          >
+            <div class="exp-row__left">
+              <span class="sq-marker" aria-hidden="true" style="margin-top: 2px"></span>
+              <div class="exp-row__meta">
+                <span class="mono">AZUMANGA DREAMSCAPE</span>
+                <span class="mono mono-muted">[EXPRESSION MIRROR · JS]</span>
+              </div>
+            </div>
+            <p class="mono exp-row__desc">
+              DEVELOPED A FULL-BLEED VAPORWAVE EXPRESSION AND WELCOME GESTURE MIRROR FEATURING A FLOATING RETRO XP WEBCAM PIP WINDOW, LIVE FPS STRIP, AND MESH OVERLAY.
+            </p>
+            <span class="mono exp-row__loc">VERCEL / LIVE ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Engineering Philosophy Sticky Showcase -->
+      <section id="philosophy" class="philosophy-section">
+        <div class="philosophy-sticky">
+          <h5 class="philosophy-watermark">
+            SYSTEMS<br />PHILOSOPHY
+          </h5>
+
+          <div class="breadcrumb">
+            <span class="mono">[ ENGINEERING PHILOSOPHY ]</span>
+            <span class="sq-marker" aria-hidden="true"></span>
+          </div>
+
+          <h5 class="philosophy-watermark philosophy-watermark--right">
+            2026<br />[EDITION]
+          </h5>
+        </div>
+
+        <div class="philosophy-cards-flow">
+          <div class="phil-card-wrap phil-card-wrap--center">
+            <article class="phil-card">
+              <img class="phil-card__img" src="./assets/phil1.png" alt="Off-Thread Performance" loading="lazy" />
+              <div class="phil-card__content">
+                <h4 class="phil-card__title">OFF-THREAD PERFORMANCE</h4>
+                <p class="phil-card__desc">
+                  Moving chunk meshing, Simplex noise, and heavy compute into Web Workers so every frame stays crisp.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="phil-card-wrap phil-card-wrap--right">
+            <article class="phil-card">
+              <img class="phil-card__img" src="./assets/phil2.png" alt="Zero-Friction Web" loading="lazy" />
+              <div class="phil-card__content">
+                <h4 class="phil-card__title">ZERO-FRICTION WEB</h4>
+                <p class="phil-card__desc">
+                  Self-contained Canvas, WebGL2 shaders, and procedural assets that boot instantaneously in the browser.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="phil-card-wrap phil-card-wrap--left">
+            <article class="phil-card">
+              <img class="phil-card__img" src="./assets/phil3.png" alt="Algorithmic Rigor" loading="lazy" />
+              <div class="phil-card__content">
+                <h4 class="phil-card__title">ALGORITHMIC RIGOR</h4>
+                <p class="phil-card__desc">
+                  Grounded in 119+ C++ data structures and algorithms solutions for clean, predictable complexity.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stack & Highlights -->
+      <section id="highlights" class="awards-section">
+        <div class="breadcrumb">
+          <span class="mono">[ STACK &amp; HIGHLIGHTS ]</span>
+          <span class="sq-marker" aria-hidden="true"></span>
+        </div>
+
+        <div class="awards-split">
+          <div class="awards-spacer"></div>
+          <div class="awards-list">
+            <a href="https://github.com/tarunjoestar/DSA" target="_blank" rel="noopener noreferrer" class="award-row">
+              <span class="mono">[ DSA REPOSITORY ]</span>
+              <span class="mono">119+ LEETCODE C++ SOLUTIONS</span>
+              <span class="mono award-row__year">[ 2026 ]</span>
+            </a>
+            <a href="https://github.com/tarunjoestar/Tarun" target="_blank" rel="noopener noreferrer" class="award-row">
+              <span class="mono">[ CORE LANGUAGES ]</span>
+              <span class="mono">C++ · C · JAVA · PYTHON · TS · JS</span>
+              <span class="mono award-row__year">[ STACK ]</span>
+            </a>
+            <a href="https://github.com/tarunjoestar/GOJO" target="_blank" rel="noopener noreferrer" class="award-row">
+              <span class="mono">[ 3D &amp; VISION ]</span>
+              <span class="mono">THREE.JS · WEBGL2 · MEDIAPIPE</span>
+              <span class="mono award-row__year">[ ENGINE ]</span>
+            </a>
+            <a href="https://github.com/tarunjoestar/Minecraft-sandbox" target="_blank" rel="noopener noreferrer" class="award-row">
+              <span class="mono">[ FULL-STACK ]</span>
+              <span class="mono">EXPRESS · WEBSOCKETS · MONGODB · DOCKER</span>
+              <span class="mono award-row__year">[ INFRA ]</span>
+            </a>
+            <a href="https://linkedin.com/in/tarun-arumugam-97ba14365" target="_blank" rel="noopener noreferrer" class="award-row">
+              <span class="mono">[ EDUCATION ]</span>
+              <span class="mono">COMPUTER SCIENCE @ SASTRA</span>
+              <span class="mono award-row__year">[ 2026 ]</span>
+            </a>
+            <a href="https://chiyos-dad-dreamscape.vercel.app" target="_blank" rel="noopener noreferrer" class="award-row">
+              <span class="mono">[ DEPLOYMENTS ]</span>
+              <span class="mono">GOJO &amp; CHIYOS-DAD-DREAMSCAPE ON VERCEL</span>
+              <span class="mono award-row__year">[ LIVE ]</span>
+            </a>
+            <a href="https://tarunjoestar.github.io/type-garden/" target="_blank" rel="noopener noreferrer" class="award-row">
+              <span class="mono">[ GITHUB PAGES ]</span>
+              <span class="mono">TYPE GARDEN PROCEDURAL CANVAS APP</span>
+              <span class="mono award-row__year">[ 2026 ]</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Giant Hover-Sweep Footer -->
+      <footer class="site-footer">
+        <a
+          href="https://github.com/tarunjoestar"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-big-link"
+        >
+          <span class="footer-big-link__sweep" aria-hidden="true"></span>
+          <h6 class="footer-big-link__label">(GITHUB)</h6>
+          <div class="footer-big-link__subs">
+            <span class="mono">[ 6 PUBLIC REPOSITORIES ]</span>
+            <span class="mono">[ @TARUNJOESTAR ]</span>
+          </div>
+        </a>
+
+        <a
+          href="https://linkedin.com/in/tarun-arumugam-97ba14365"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-big-link"
+        >
+          <span class="footer-big-link__sweep" aria-hidden="true"></span>
+          <h6 class="footer-big-link__label">(LINKEDIN)</h6>
+          <div class="footer-big-link__subs">
+            <span class="mono">[ SASTRA COMPUTER SCIENCE ]</span>
+            <span class="mono">[ CONNECT WITH TARUN ]</span>
+          </div>
+        </a>
+
+        <a href="mailto:contact.tarun2006@gmail.com" class="footer-big-link">
+          <span class="footer-big-link__sweep" aria-hidden="true"></span>
+          <h6 class="footer-big-link__label">(EMAIL)</h6>
+          <div class="footer-big-link__subs">
+            <span class="mono">[ DROP ME A LINE ]</span>
+            <span class="mono">[ CONTACT.TARUN2006@GMAIL.COM ]</span>
+          </div>
+        </a>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom__left">
+            <a
+              href="https://github.com/tarunjoestar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rollup-link mono footer-rollup"
+            >
+              <span class="rollup-link__track">
+                <span>ENGINEERED BY</span>
+                <span aria-hidden="true">ENGINEERED BY</span>
+              </span>
+            </a>
+            <a
+              href="https://github.com/tarunjoestar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rollup-link mono footer-rollup"
+            >
+              <span class="rollup-link__track">
+                <span>TARUN ARUMUGAM</span>
+                <span aria-hidden="true">TARUN ARUMUGAM</span>
+              </span>
+            </a>
+          </div>
+
+          <span class="mono">ALL RIGHTS RESERVED ©2026</span>
+
+          <div class="footer-bottom__right">
+            <a
+              href="https://github.com/tarunjoestar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rollup-link mono footer-rollup"
+            >
+              <span class="rollup-link__track">
+                <span>GITHUB</span>
+                <span aria-hidden="true">GITHUB</span>
+              </span>
+            </a>
+            <a
+              href="https://linkedin.com/in/tarun-arumugam-97ba14365"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rollup-link mono footer-rollup"
+            >
+              <span class="rollup-link__track">
+                <span>LINKEDIN</span>
+                <span aria-hidden="true">LINKEDIN</span>
+              </span>
+            </a>
+            <a
+              href="https://discord.gg/us7Tb54D"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rollup-link mono footer-rollup"
+            >
+              <span class="rollup-link__track">
+                <span>DISCORD</span>
+                <span aria-hidden="true">DISCORD</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./scripts/main.js"></script>
+  </body>
+</html>
