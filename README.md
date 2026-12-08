@@ -20,6 +20,7 @@ A zero-dependency personal developer portfolio for **Tarun Arumugam** ([@tarunjo
 | **VoxelCloud Sandbox** | TypeScript, WebGL2, Express, WebSockets, MongoDB | [GitHub](https://github.com/tarunjoestar/Minecraft-sandbox) |
 | **Type Garden** | HTML5 Canvas, JavaScript | [Live](https://tarunjoestar.github.io/type-garden/) · [GitHub](https://github.com/tarunjoestar/type-garden) |
 | **Azumanga Dreamscape** | JavaScript, MediaPipe | [Live](https://chiyos-dad-dreamscape.vercel.app) · [GitHub](https://github.com/tarunjoestar/azumanga) |
+| **DASH Art Studio** | React 19, TypeScript, Vite | [Live](https://tarunjoestar.github.io/dash/) · [GitHub](https://github.com/tarunjoestar/dash) |
 | **DSA** | C++ (119+ LeetCode solutions) | [GitHub](https://github.com/tarunjoestar/DSA) |
 
 ## Project Structure
